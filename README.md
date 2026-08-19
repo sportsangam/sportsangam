@@ -1,16 +1,38 @@
-## Hi there 👋
+# Sportsangam
 
-<!--
-**sportsangam/sportsangam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cricket, esports and gaming resources.**
 
-Here are some ideas to get you started:
+Sportsangam covers cricket, BGMI, PUBG Mobile, esports and gaming with practical guides, statistics, records, updates and analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What We Cover
+
+* Cricket records, statistics and match information
+* BGMI and PUBG Mobile guides
+* Esports updates and player profiles
+* Gaming sensitivity and settings guides
+* Gaming device and FPS information
+* Sports and esports analysis
+
+## Official Website
+
+Visit **Sportsangam** for the latest cricket, esports and gaming content:
+
+[Sportsangam](https://sportsangam.com/)
+
+## Featured Topics
+
+### BGMI & PUBG Mobile
+
+Guides covering sensitivity settings, controls, updates, FPS, esports players and gameplay information.
+
+### Cricket
+
+Cricket records, statistics, scorecards, timelines and match-related information.
+
+### Esports
+
+Esports news, player profiles, tournament information and gaming analysis.
+
+## About Sportsangam
+
+Sportsangam is a sports and gaming publication focused on creating useful, accessible and regularly updated resources for cricket, esports and gaming audiences.
